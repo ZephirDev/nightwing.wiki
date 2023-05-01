@@ -2,7 +2,7 @@
   - Surveys
     - [github:release](https://github.com/ZephirDev/nightwing/wiki/github:release)
   - Sites
-    - [github]https://github.com/ZephirDev/nightwing/wiki/github)
+    - [github](https://github.com/ZephirDev/nightwing/wiki/github)
   - Reports
     - [googlechat](https://github.com/ZephirDev/nightwing/wiki/googlechat)
     - [smtp](https://github.com/ZephirDev/nightwing/wiki/smtp)
