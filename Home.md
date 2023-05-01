@@ -5,13 +5,13 @@ If you build it from the source without changing any variable then all files are
 
 # Summary
 
-- [Configuration file syntax](./Configurations/Configuration%20file%20syntax.md)
+- [Configuration file syntax](https://github.com/ZephirDev/nightwing/wiki/Configuration-file-syntax)
   - Surveys
-    - [github:release](./Configurations/Surveys/github%3Arelease.md)
+    - [github:release](https://github.com/ZephirDev/nightwing/wiki/github:release)
   - Sites
-    - [github](./Configurations/Sites/github.md)
+    - [github]https://github.com/ZephirDev/nightwing/wiki/github)
   - Reports
-    - [googlechat]()
-    - [smtp]()
+    - [googlechat](https://github.com/ZephirDev/nightwing/wiki/googlechat)
+    - [smtp](https://github.com/ZephirDev/nightwing/wiki/smtp)
 - Advanced
-  - [Environment variables](./Advanced/Environment%20variables.md)
+  - [Environment variables](https://github.com/ZephirDev/nightwing/wiki/Environment-variables)

@@ -14,7 +14,7 @@ surveys:
 
 ## Parameters
 
-This suvery inherit of [basic_survey](./basic_survey.md).
+This suvery inherit of [basic_survey](https://github.com/ZephirDev/nightwing/wiki/basic_survey).
 
 - `type` must be always `github:release`
 - `project` must be the project reference: `${namespace}/${project_name}`

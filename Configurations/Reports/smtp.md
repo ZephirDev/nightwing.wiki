@@ -14,6 +14,8 @@ reports:
 
 ## Parameters
 
+This report inherit of [basic_report](https://github.com/ZephirDev/nightwing/wiki/basic_report).
+
 - `type` must be always `smtp`
 - `host` is the stmp server host or ip
 - `port` is the stmp server port
