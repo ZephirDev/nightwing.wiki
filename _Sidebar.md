@@ -1,0 +1,10 @@
+- [Configuration file syntax](./Configurations/Configuration%20file%20syntax.md)
+  - Surveys
+    - [github:release](./Configurations/Surveys/github%3Arelease.md)
+  - Sites
+    - [github](./Configurations/Sites/github.md)
+  - Reports
+    - [googlechat]()
+    - [smtp]()
+- Advanced
+  - [Environment variables](./Advanced/Environment%20variables.md)
